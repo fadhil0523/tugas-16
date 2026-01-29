@@ -1,0 +1,27 @@
+.card{
+    border: 1px solid #ccc;
+    padding: 16px;
+    border-radius: 18px;
+}
+.card__title{
+    font-size: 20px;
+    color: orangered;
+}
+.card__description{
+    font: 14px;
+    color: grey;
+}
+.navbar__menu{
+    border: 1px solid #ccc;
+    padding: 16px;
+    border-radius: 18px;
+}
+.navbar__item{
+    font-size: 20px;
+    color: rgb(45, 44, 44);
+}
+.navbar--sticky{
+    position: sticky;
+    top: 0;
+    background-color: white;
+}
